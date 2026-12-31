@@ -2,7 +2,7 @@
 
 Power BI dashboard analyzing 2025 U.S. imports for consumption in machinery and electronics using official public data from the U.S. International Trade Commission (USITC) DataWeb.
 
-This project was built independently for portfolio and interview preparation. It is not affiliated with or prepared for KPMG.
+This is an independent project built with public data.
 
 ## Dashboard Preview
 
